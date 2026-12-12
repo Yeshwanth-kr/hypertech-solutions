@@ -1,60 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <!-- Homepage -->
   <url>
-    <loc>https://business.yeshwanth.online/</loc>
-    <lastmod>2025-11-09</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>1.0</priority>
+    <loc>https://business.yeshwanth.net/</loc>
+    <lastmod>2026-12-12</lastmod>
   </url>
-
-  <!-- Profile Picture -->
-    <url>
-    <loc>https://yeshwanth.online/assets/img/home-perfil.webp</loc>
-    <lastmod>2025-11-09</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>1.0</priority>
-  </url>
-
-  <!-- Features -->
   <url>
-    <loc>https://business.yeshwanth.online/index.html#features</loc>
-    <lastmod>2025-06-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://business.yeshwanth.net/privacyPolicy.html</loc>
+    <lastmod>2026-12-12</lastmod>
   </url>
-
-  <!-- About -->
   <url>
-    <loc>https://business.yeshwanth.online/index.html#about</loc>
-    <lastmod>2025-06-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://business.yeshwanth.net/termsandconditions.html</loc>
+    <lastmod>2026-12-12</lastmod>
   </url>
-
-  <!-- Privacy Policy -->
-  <url>
-    <loc>https://business.yeshwanth.online/privacyPolicy.html</loc>
-    <lastmod>2025-06-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <!-- Terms And Conditions -->
-  <url>
-    <loc>https://business.yeshwanth.online/termsandconditions.html</loc>
-    <lastmod>2025-06-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <!-- Contact -->
-  <url>
-    <loc>https://business.yeshwanth.online/index.html#contact-us</loc>
-    <lastmod>2025-06-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
 </urlset>

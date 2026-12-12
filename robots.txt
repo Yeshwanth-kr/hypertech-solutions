@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Sitemap location
-Sitemap: https://business.yeshwanth.online/sitemap.xml
+Sitemap: https://business.yeshwanth.net/sitemap.xml

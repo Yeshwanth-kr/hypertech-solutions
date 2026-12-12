@@ -3,8 +3,38 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Terms & Conditions - HyperTech Solutions</title>
-    <!-- Tailwind CSS CDN -->
+    <title>Terms &amp; Conditions — HyperTech Solutions</title>
+    <meta
+      name="description"
+      content="Terms and Conditions governing access to and use of HyperTech Solutions websites, software, and automation services."
+    />
+    <meta name="author" content="V Yeshwanth Krishna" />
+    <meta name="robots" content="index, follow" />
+    <link
+      rel="canonical"
+      href="https://business.yeshwanth.net/termsandconditions.html"
+    />
+    <meta name="theme-color" content="#4f46e5" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://business.yeshwanth.net/termsandconditions.html"
+    />
+    <meta
+      property="og:title"
+      content="Terms &amp; Conditions — HyperTech Solutions"
+    />
+    <meta
+      property="og:description"
+      content="Terms and Conditions governing access to and use of HyperTech Solutions services."
+    />
+
+    <!-- Icon -->
+    <link href="/assets/favicon.png" rel="icon" type="image/png" />
+
+    <!-- Tailwind CSS CDN & Fonts -->
     <script src="https://cdn.tailwindcss.com"></script>
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
@@ -16,70 +46,68 @@
         margin: 0;
         padding: 0;
         box-sizing: border-box;
-        background-color: #f8fafc; /* Light Slate */
-        color: #1e293b; /* Dark Slate */
+        background-color: #f8fafc;
+        color: #1e293b;
       }
-      /* Custom scroll-to-top button styling */
       #scrollToTopBtn {
-        display: none; /* Hidden by default */
-        position: fixed; /* Fixed position */
-        bottom: 20px; /* Place at the bottom */
-        right: 20px; /* Place at the right */
-        z-index: 99; /* Ensure it's above other content */
-        border: none; /* Remove borders */
-        outline: none; /* Remove outline */
-        background-color: #6366f1; /* Indigo 500 */
-        color: white; /* White text */
-        cursor: pointer; /* Add a mouse pointer on hover */
-        padding: 12px 18px; /* Some padding */
-        border-radius: 9999px; /* Rounded corners */
-        font-size: 16px; /* Increase font size */
-        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+        display: none;
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        z-index: 99;
+        border: none;
+        outline: none;
+        background-color: #6366f1;
+        color: white;
+        cursor: pointer;
+        padding: 12px 18px;
+        border-radius: 9999px;
+        font-size: 16px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
         transition: background-color 0.3s ease, transform 0.3s ease;
       }
       #scrollToTopBtn:hover {
-        background-color: #4f46e5; /* Indigo 600 */
-        transform: translateY(-2px); /* Slight lift on hover */
+        background-color: #4f46e5;
+        transform: translateY(-2px);
       }
     </style>
   </head>
   <body class="antialiased">
-    <!-- Header Section (Consistent with Landing Page) -->
+    <!-- Header Section -->
     <header class="bg-indigo-600 text-white p-4 shadow-md rounded-b-lg">
       <nav
         class="container mx-auto flex flex-col md:flex-row justify-between items-center px-4"
       >
         <a
-          href="index.html"
+          href="/index.html"
           class="text-2xl font-bold mb-2 md:mb-0 rounded-md px-3 py-2 hover:bg-indigo-700 transition duration-300"
           >HyperTech Solutions</a
         >
-        <!-- Navigation links - simplified for policy page, focusing on returning to home -->
         <div
           class="flex flex-wrap justify-center md:space-x-4 space-x-2 text-sm md:text-base"
         >
           <a
-            href="index.html#features"
+            href="/index.html#features"
             class="hover:underline rounded-md px-2 py-1 md:px-3 md:py-2 hover:bg-indigo-700 transition duration-300"
             >Features</a
           >
           <a
-            href="index.html#about"
+            href="/index.html#about"
             class="hover:underline rounded-md px-2 py-1 md:px-3 md:py-2 hover:bg-indigo-700 transition duration-300"
             >About</a
           >
           <a
-            href="index.html#contact-us"
+            href="/index.html#contact-us"
             class="hover:underline rounded-md px-2 py-1 md:px-3 md:py-2 hover:bg-indigo-700 transition duration-300"
             >Contact Us</a
           >
           <a
-            href="index.html#privacy-policy"
+            href="/privacyPolicy.html"
             class="hover:underline rounded-md px-2 py-1 md:px-3 md:py-2 hover:bg-indigo-700 transition duration-300"
             >Privacy Policy</a
           >
           <a
-            href="#"
+            href="/termsandconditions.html"
             class="font-bold underline rounded-md px-2 py-1 md:px-3 md:py-2 bg-indigo-700"
             >Terms</a
           >
@@ -93,7 +121,7 @@
         <h1
           class="text-3xl md:text-4xl font-bold text-center mb-8 md:mb-10 text-gray-800"
         >
-          Terms & Conditions
+          Terms &amp; Conditions
         </h1>
         <p class="text-gray-600 text-sm md:text-base text-center mb-8">
           <em>Last updated: August 17, 2025</em>
@@ -105,11 +133,15 @@
           <p>
             Welcome to HyperTech Solutions! These Terms and Conditions ("Terms")
             govern your use of the HyperTech Solutions website located at
-            [hypertech-solutions.vercel.app/] (the "Website") and any services
-            provided by HyperTech Solutions (collectively, the "Service"). By
-            accessing or using the Service, you agree to be bound by these
-            Terms. If you disagree with any part of the terms, then you may not
-            access the Service.
+            <a
+              href="https://business.yeshwanth.net/"
+              class="text-indigo-600 hover:underline"
+              >https://business.yeshwanth.net/</a
+            >
+            (the "Website") and any services provided by HyperTech Solutions
+            (collectively, the "Service"). By accessing or using the Service,
+            you agree to be bound by these Terms. If you disagree with any part
+            of the terms, then you may not access the Service.
           </p>
 
           <h2
@@ -239,8 +271,7 @@
           </h2>
           <p>
             These Terms shall be governed and construed in accordance with the
-            laws of [Your State/Country], without regard to its conflict of law
-            provisions.
+            laws of India, without regard to its conflict of law provisions.
           </p>
 
           <h2
@@ -250,15 +281,16 @@
             8. Contact Us
           </h2>
           <p>
-            If you have any questions about these Terms & Conditions, please
+            If you have any questions about these Terms &amp; Conditions, please
             contact us:
           </p>
           <ul class="list-disc list-inside ml-4 space-y-2">
             <li>
               Owner:
               <a
-                href="https://yeshwanth.online"
+                href="https://yeshwanth.net"
                 target="_blank"
+                rel="noopener"
                 class="text-indigo-600 hover:underline"
                 >Yeshwanth Krishna</a
               >
@@ -266,9 +298,9 @@
             <li>
               By email:
               <a
-                href="mailto:business@yeshwanth.online"
+                href="mailto:business@yeshwanth.net"
                 class="text-indigo-600 hover:underline"
-                >business@yeshwanth.online</a
+                >business@yeshwanth.net</a
               >
             </li>
             <li>
@@ -284,35 +316,38 @@
       </div>
     </section>
 
-    <!-- Scroll to Top Button (Consistent with Landing Page) -->
+    <!-- Scroll to Top Button -->
     <button id="scrollToTopBtn" title="Go to top">↑</button>
 
-    <!-- Footer Section (Consistent with Landing Page) -->
+    <!-- Footer Section -->
     <footer class="bg-gray-800 text-white py-6 md:py-8 mt-8 rounded-t-lg">
       <div class="container mx-auto text-center px-4">
         <p class="text-sm md:text-base">
-          &copy; 2025
-          <a href="https://yeshwanth.online">Yeshwanth Krishna</a>. All
-          rights reserved.
+          &copy; 2026
+          <a href="https://yeshwanth.net" target="_blank" rel="noopener"
+            >Yeshwanth Krishna</a
+          >. All rights reserved.
         </p>
         <div
           class="flex flex-wrap justify-center space-x-4 md:space-x-6 mt-3 md:mt-4 text-sm md:text-base"
         >
           <a
-            href="privacy-policy.html"
+            href="/privacyPolicy.html"
             class="hover:text-indigo-400 transition duration-300"
             >Privacy Policy</a
           >
-          <a href="#" class="hover:text-indigo-400 transition duration-300"
-            >Terms & Conditions</a
-          >
           <a
-            href="index.html#refund-cancellation"
+            href="/termsandconditions.html"
             class="hover:text-indigo-400 transition duration-300"
-            >Refund & Cancellation</a
+            >Terms &amp; Conditions</a
           >
           <a
-            href="index.html#contact-us"
+            href="/index.html#refund-cancellation"
+            class="hover:text-indigo-400 transition duration-300"
+            >Refund &amp; Cancellation</a
+          >
+          <a
+            href="/index.html#contact-us"
             class="hover:text-indigo-400 transition duration-300"
             >Contact Us</a
           >
@@ -321,10 +356,8 @@
     </footer>
 
     <script>
-      // Get the button
       let scrollToTopBtn = document.getElementById("scrollToTopBtn");
 
-      // When the user scrolls down 20px from the top of the document, show the button
       window.onscroll = function () {
         scrollFunction();
       };
@@ -340,10 +373,9 @@
         }
       }
 
-      // When the user clicks on the button, scroll to the top of the document
       scrollToTopBtn.addEventListener("click", function () {
-        document.body.scrollTop = 0; // For Safari
-        document.documentElement.scrollTop = 0; // For Chrome, Firefox, IE and Opera
+        document.body.scrollTop = 0;
+        document.documentElement.scrollTop = 0;
       });
     </script>
   </body>
