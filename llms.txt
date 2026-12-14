@@ -1,0 +1,18 @@
+# HyperTech Solutions
+
+> Custom software development, full-stack web applications, and workflow automation solutions built for speed, security, and reliability by V Yeshwanth Krishna.
+
+## Resources
+
+- [HyperTech Solutions Home](https://business.yeshwanth.net/): Official service overview, capabilities, and contact details.
+- [Privacy Policy](https://business.yeshwanth.net/privacyPolicy.html): Information collection, usage, and security practices.
+- [Terms & Conditions](https://business.yeshwanth.net/termsandconditions.html): Terms governing access to and use of HyperTech Solutions services.
+- [Source Code Repository](https://github.com/Yeshwanth-kr/hypertech-solutions): Public website source code.
+- [Founder Portfolio](https://yeshwanth.net/): Full-stack engineering portfolio and browser utilities by V Yeshwanth Krishna.
+- [Sitemap](https://business.yeshwanth.net/sitemap.xml): XML sitemap for search and agent discovery.
+
+## Core Offerings & Contact
+
+- **Services:** Custom full-stack web applications (Node.js, Express, React, MySQL), internal enterprise portals, and workflow automation pipelines.
+- **Email:** business@yeshwanth.net
+- **Phone:** +91-70639-29660

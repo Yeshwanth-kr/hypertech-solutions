@@ -1,0 +1,15 @@
+{
+  "entries": [
+    {
+      "@context": "https://agenticresourcediscovery.org/context/v1",
+      "identifier": "urn:air:business.yeshwanth.net:documentation:llms",
+      "displayName": "HyperTech Solutions Documentation & Services",
+      "type": "text/markdown",
+      "url": "https://business.yeshwanth.net/llms.txt",
+      "representativeQueries": [
+        "What custom software development and workflow automation services does HyperTech Solutions offer?",
+        "How can I contact HyperTech Solutions for a custom web application or software project?"
+      ]
+    }
+  ]
+}

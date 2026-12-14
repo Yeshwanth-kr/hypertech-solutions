@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
+<head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>HyperTech Solutions — Custom Software Development &amp; Automation</title>
+    <title>HyperTech Solutions — Custom Software Development & Automation</title>
     <meta
       name="description"
       content="HyperTech Solutions delivers custom software development, web applications, and workflow automation solutions built for speed, security, and reliability."
@@ -11,33 +11,46 @@
     <meta name="author" content="V Yeshwanth Krishna" />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://business.yeshwanth.net/" />
+    <link rel="ard" href="/.well-known/ard.json" />
     <meta name="theme-color" content="#4f46e5" />
+
+    <!-- Icons & PWA -->
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="HyperTech" />
+    <link rel="manifest" href="/site.webmanifest" />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://business.yeshwanth.net/" />
     <meta
       property="og:title"
-      content="HyperTech Solutions — Custom Software Development &amp; Automation"
+      content="HyperTech Solutions — Custom Software Development & Automation"
     />
     <meta
       property="og:description"
       content="Custom software development, web applications, and workflow automation solutions by HyperTech Solutions."
+    />
+    <meta
+      property="og:image"
+      content="https://business.yeshwanth.net/web-app-manifest-512x512.png"
     />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
     <meta
       name="twitter:title"
-      content="HyperTech Solutions — Custom Software Development &amp; Automation"
+      content="HyperTech Solutions — Custom Software Development & Automation"
     />
     <meta
       name="twitter:description"
       content="Custom software development, web applications, and workflow automation solutions by HyperTech Solutions."
     />
-
-    <!-- Icon -->
-    <link href="/assets/favicon.png" rel="icon" type="image/png" />
+    <meta
+      name="twitter:image"
+      content="https://business.yeshwanth.net/web-app-manifest-512x512.png"
+    />
 
     <!-- Tailwind CSS CDN & Fonts -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -53,6 +66,8 @@
         "@type": "ProfessionalService",
         "name": "HyperTech Solutions",
         "url": "https://business.yeshwanth.net/",
+        "image": "https://business.yeshwanth.net/web-app-manifest-512x512.png",
+        "logo": "https://business.yeshwanth.net/web-app-manifest-512x512.png",
         "description": "Custom software development, web applications, and workflow automation services.",
         "email": "business@yeshwanth.net",
         "telephone": "+91-70639-29660",
@@ -63,51 +78,6 @@
         }
       }
     </script>
-
-    <style>
-      body {
-        font-family: "Inter", sans-serif;
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-        background-color: #f8fafc;
-        color: #1e293b;
-      }
-      #scrollToTopBtn {
-        display: none;
-        position: fixed;
-        bottom: 20px;
-        right: 20px;
-        z-index: 99;
-        border: none;
-        outline: none;
-        background-color: #6366f1;
-        color: white;
-        cursor: pointer;
-        padding: 12px 18px;
-        border-radius: 9999px;
-        font-size: 16px;
-        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-        transition: background-color 0.3s ease, transform 0.3s ease;
-      }
-      #scrollToTopBtn:hover {
-        background-color: #4f46e5;
-        transform: translateY(-2px);
-      }
-      @keyframes fadeIn {
-        from {
-          opacity: 0;
-          transform: translateY(20px);
-        }
-        to {
-          opacity: 1;
-          transform: translateY(0);
-        }
-      }
-      .animate-fadeIn {
-        animation: fadeIn 1s ease-out forwards;
-      }
-    </style>
   </head>
   <body class="antialiased">
     <!-- Header Section -->
