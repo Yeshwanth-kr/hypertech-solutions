@@ -1,4 +1,4 @@
-name: Production Quality Gate
+﻿name: Production Quality Gate
 
 on:
   push:
@@ -38,7 +38,7 @@ jobs:
           '
 
       - name: Run Trivy filesystem vulnerability scan
-        uses: aquasecurity/trivy-action@0.30.0
+        uses: aquasecurity/trivy-action@v0.35.0
         with:
           scan-type: fs
           scan-ref: .
